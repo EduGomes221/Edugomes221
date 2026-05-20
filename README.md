@@ -33,7 +33,6 @@ Estou sempre buscando aprender novas tecnologias e desenvolver projetos prático
 * VPN
 * Firewall
 * Docker
-* Git & GitHub
 
 ---
 
