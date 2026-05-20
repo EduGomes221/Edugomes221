@@ -1,35 +1,43 @@
-# 👋 Olá, eu sou Carlos Eduardo
+# 👨‍💻 Carlos Eduardo
 
-🎓 Estudante de Ciência da Computação  
-🌐 Focado em Redes de Computadores e Infraestrutura  
-💻 Estudando Linux, Virtualização, VPNs e Segurança
-
----
-
-## 🚀 Tecnologias
-
-![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge&logo=linux)
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows)
+🎓 Estudante de Ciência da Computação
+🌐 Focado em Redes de Computadores, Infraestrutura e Segurança de Redes
+💻 Estudando Linux Server, Windows Server, Virtualização, Firewall, VPN e Monitoramento
 
 ---
 
-## 📚 Atualmente estudando
+# 🚀 Sobre Mim
 
-- Redes de Computadores
-- Linux Server
-- Firewall e VPN
-- Virtualização
-- Monitoramento de Redes
+Sou estudante de Ciência da Computação apaixonado por tecnologia, infraestrutura e redes de computadores.
+Atualmente venho aprofundando meus conhecimentos em administração de servidores, virtualização, segurança de redes e monitoramento de ambientes corporativos.
+
+Tenho interesse em atuar com:
+
+* Redes e infraestrutura
+* Cybersecurity
+* Administração de servidores
+* Virtualização
+* Cloud e monitoramento
+
+Estou sempre buscando aprender novas tecnologias e desenvolver projetos práticos para evoluir profissionalmente.
 
 ---
 
-## 📊 Estatísticas
+# 🛠️ Tecnologias e Ferramentas
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEUUSUARIO&show_icons=true&theme=tokyonight)
+* Linux
+* Windows Server
+* Cisco
+* Mikrotik
+* VirtualBox / VMware
+* VPN
+* Firewall
+* Docker
+* Git & GitHub
 
 ---
 
-## 🌎 Contato
+# 📫 Contato
 
-[LinkedIn](https://linkedin.com/)
+📧 Email: [edugfh07@gmail.com](edugfh07@gmail.com)
+📱 WhatsApp: +55 (83) 99359-7997
