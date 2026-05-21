@@ -27,12 +27,10 @@ Estou sempre buscando aprender novas tecnologias e desenvolver projetos prático
 
 * Linux
 * Windows Server
-* Cisco
 * Mikrotik
 * VirtualBox / VMware
 * VPN
 * Firewall
-* Docker
 
 ---
 
